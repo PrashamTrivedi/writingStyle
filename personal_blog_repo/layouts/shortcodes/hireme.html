@@ -1,0 +1,281 @@
+{{- $style := .Get "style" | default "default" -}}
+{{- $size := .Get "size" | default "medium" -}}
+
+<div class="hireme-section hireme-{{ $style }} hireme-{{ $size }}">
+  <div class="hireme-header">
+    <div class="hireme-status">
+      <span class="status-dot available"></span>
+      <span class="status-text">Available for New Projects</span>
+    </div>
+    <h3 class="hireme-title">Ready to Work Together?</h3>
+    <p class="hireme-description">
+      I'm accepting new clients for 2025. Let's discuss how I can help transform your business with modern technology solutions.
+    </p>
+  </div>
+  
+  <div class="hireme-contact-methods">
+    <div class="contact-method primary">
+      <span class="contact-icon">📧</span>
+      <div class="contact-info">
+        <h4>Email Me</h4>
+        <a href="mailto:contact@prashamhtrivedi.in">contact@prashamhtrivedi.in</a>
+        <p>Best for project inquiries and detailed discussions</p>
+      </div>
+    </div>
+    
+    <div class="contact-method">
+      <span class="contact-icon">💼</span>
+      <div class="contact-info">
+        <h4>LinkedIn</h4>
+        <a href="https://www.linkedin.com/in/prasham-trivedi-71521724/" target="_blank" rel="noopener">Connect with me</a>
+        <p>Professional networking and quick questions</p>
+      </div>
+    </div>
+    
+    <div class="contact-method">
+      <span class="contact-icon">📋</span>
+      <div class="contact-info">
+        <h4>View Services</h4>
+        <a href="/work">Explore my services</a>
+        <p>Learn about what I can help you with</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="hireme-footer">
+    <p class="response-time">
+      <strong>Quick Response:</strong> I typically respond to inquiries within 24 hours during business days.
+    </p>
+  </div>
+</div>
+
+<style>
+.hireme-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem 0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.hireme-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #3b82f6, #10b981);
+  border-radius: 12px 12px 0 0;
+}
+
+.hireme-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hireme-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #10b981;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.3);
+  animation: pulse 2s infinite;
+}
+
+.status-text {
+  font-weight: 600;
+  color: #059669;
+  font-size: 0.95rem;
+}
+
+.hireme-title {
+  margin: 0 0 1rem 0;
+  color: #1e293b;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.hireme-description {
+  color: #64748b;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.hireme-contact-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.contact-method {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+  border: 1px solid rgba(203, 213, 225, 0.8);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-method:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-method.primary {
+  border-left: 4px solid #3b82f6;
+}
+
+.contact-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.contact-info h4 {
+  margin: 0 0 0.5rem 0;
+  color: #1e293b;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.contact-info a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.2s ease;
+}
+
+.contact-info a:hover {
+  border-bottom-color: #3b82f6;
+  background-color: transparent;
+}
+
+.contact-info p {
+  margin: 0.5rem 0 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.hireme-footer {
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(203, 213, 225, 0.8);
+}
+
+.response-time {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Size variations */
+.hireme-compact {
+  padding: 1.5rem;
+}
+
+.hireme-compact .hireme-contact-methods {
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.hireme-compact .contact-method {
+  padding: 1rem;
+}
+
+.hireme-large {
+  padding: 3rem;
+}
+
+/* Style variations */
+.hireme-minimal {
+  background: transparent;
+  border: 2px dashed #cbd5e1;
+  box-shadow: none;
+}
+
+.hireme-minimal::before {
+  display: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .hireme-section {
+    padding: 1.5rem;
+  }
+  
+  .hireme-contact-methods {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .contact-method {
+    padding: 1rem;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .hireme-section {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    border-color: #475569;
+  }
+  
+  .hireme-title {
+    color: #f1f5f9;
+  }
+  
+  .hireme-description {
+    color: #cbd5e1;
+  }
+  
+  .contact-method {
+    background-color: rgba(30, 41, 59, 0.6);
+    border-color: rgba(71, 85, 105, 0.8);
+  }
+  
+  .contact-info h4 {
+    color: #f1f5f9;
+  }
+  
+  .contact-info a {
+    color: #5fa8d3;
+  }
+  
+  .contact-info a:hover {
+    border-bottom-color: #5fa8d3;
+  }
+  
+  .contact-info p {
+    color: #cbd5e1;
+  }
+  
+  .hireme-footer {
+    border-top-color: rgba(71, 85, 105, 0.8);
+  }
+  
+  .response-time {
+    color: #cbd5e1;
+  }
+  
+  .hireme-minimal {
+    border-color: #475569;
+  }
+}
+</style>

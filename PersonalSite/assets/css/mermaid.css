@@ -1,0 +1,35 @@
+/* assets/css/mermaid.css */
+.mermaid-container {
+    width: 100%;
+    margin: 2rem 0;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.03);
+    border-radius: 8px;
+}
+
+.mermaid {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.mermaid svg {
+    max-width: 100%;
+    height: auto !important;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .mermaid-container {
+        background: rgba(255, 255, 255, 0.03);
+    }
+}
+
+/* Fix for mobile responsiveness */
+@media (max-width: 768px) {
+    .mermaid svg {
+        font-size: 14px;
+    }
+}

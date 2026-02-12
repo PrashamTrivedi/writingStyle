@@ -1,0 +1,1311 @@
+/* Custom CSS for UI Improvements - Non-critical styles */
+/* Critical styles are inlined in head for performance */
+
+:root {
+  /* Extended color palette */
+  --custom-link-hover-bg: var(--custom-primary);
+  --custom-link-hover-text: #ffffff;
+  --custom-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  --custom-font-code: 'JetBrains Mono', 'Roboto Mono', monospace;
+}
+
+/* Enhanced body styles - extends critical CSS */
+body {
+  font-family: var(--custom-font-primary);
+}
+
+/* Update link styles - Creative highlighting */
+a {
+  color: inherit;
+  text-decoration: none;
+  background: linear-gradient(to right, var(--custom-primary), var(--custom-secondary));
+  background-size: 100% 3px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  border-bottom: none;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 0 2px;
+}
+
+a:hover {
+  background-size: 100% 100%;
+  color: #ffffff;
+  border-radius: 3px;
+  padding: 2px 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Enhanced blog content links with creative styling */
+article section.body a,
+.content article .body a {
+  background: linear-gradient(to right, var(--custom-primary) 0%, var(--custom-secondary) 100%);
+  background-size: 0% 3px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  border-bottom: 2px dotted var(--custom-primary);
+  color: var(--custom-primary);
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  padding: 1px 3px;
+}
+
+article section.body a::before,
+.content article .body a::before {
+  content: '→';
+  opacity: 1;
+  margin-right: 4px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  transform: translateX(0);
+  color: inherit;
+}
+
+article section.body a:hover::before,
+.content article .body a:hover::before {
+  opacity: 1;
+  margin-right: 4px;
+  transform: translateX(0);
+  color: #ffffff;
+}
+
+article section.body a:hover,
+.content article .body a:hover {
+  background-size: 100% 100%;
+  color: #ffffff;
+  border-bottom: none;
+  border-radius: 4px;
+  padding: 2px 6px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+}
+
+/* External links indicator */
+article section.body a[href^="http"]::after,
+.content article .body a[href^="http"]::after {
+  content: '↗';
+  font-size: 0.8em;
+  margin-left: 2px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+article section.body a[href^="http"]:hover::after,
+.content article .body a[href^="http"]:hover::after {
+  opacity: 1;
+}
+
+/* Update heading colors/styles (Example) */
+h1::before, h2::before, h3::before, h4::before, h5::before, h6::before {
+  color: var(--custom-secondary); /* Use secondary color for heading markers */
+}
+
+/* --- Navigation Improvements --- */
+
+header nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem; /* Add space between nav items */
+}
+
+header nav ul li {
+  text-indent: 0; /* Remove default indent */
+}
+
+header nav ul li::before {
+  content: ''; /* Remove default bullet */
+}
+
+header nav a {
+  border-bottom: none; /* Remove underline from nav links */
+  padding: 0.5rem 0;
+  position: relative;
+  font-weight: 500; /* Slightly bolder nav links */
+}
+
+/* Add a subtle bottom border effect on hover/focus for nav links */
+header nav a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--custom-accent); /* Use accent color */
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+
+header nav a:hover::after,
+header nav a:focus::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+header nav a:hover {
+  background-color: transparent; /* Override default link hover */
+  color: var(--custom-primary); /* Change text color on hover */
+}
+
+
+/* --- Other Potential Improvements (Add as needed) --- */
+
+/* Example: Adjust blockquote style */
+blockquote {
+  background-color: #f9f9f9; /* Lighter background */
+  border-left: 4px solid var(--custom-secondary); /* Use secondary color */
+  color: #555; /* Slightly darker text */
+}
+
+/* Example: Adjust code block appearance */
+pre {
+  border: 1px solid var(--custom-border);
+  border-radius: 4px;
+  padding: 1em;
+  background-color: #fdfdfd; /* Very light background for code */
+}
+/* --- Dark Mode Overrides --- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Define dark theme color palette */
+    --custom-primary-dark: #5fa8d3; /* Lighter blue */
+    --custom-secondary-dark: #6edea8; /* Lighter green */
+    --custom-accent-dark: #f3d95f;  /* Adjusted yellow */
+    --custom-background-dark: #1a1d24; /* Dark blue/grey */
+    --custom-text-dark: #e0e0e0;     /* Light grey text */
+    --custom-border-dark: #444444;
+    --custom-link-hover-bg-dark: var(--custom-primary-dark);
+    --custom-link-hover-text-dark: #1a1d24; /* Dark text on hover */
+    --custom-blockquote-bg-dark: #252a33;
+    --custom-code-bg-dark: #2c313a;
+  }
+
+  /* Apply dark theme base colors */
+  body {
+    color: var(--custom-text-dark);
+    background-color: var(--custom-background-dark);
+  }
+
+  /* Update link styles for dark mode */
+  a {
+    background: linear-gradient(to right, var(--custom-primary-dark), var(--custom-secondary-dark));
+    background-size: 100% 3px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+  }
+
+  a:hover {
+    background-size: 100% 100%;
+    color: var(--custom-background-dark);
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.15);
+  }
+
+  /* Enhanced blog content links for dark mode */
+  article section.body a,
+  .content article .body a {
+    background: linear-gradient(to right, var(--custom-primary-dark) 0%, var(--custom-secondary-dark) 100%);
+    background-size: 0% 3px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    border-bottom: 2px dotted var(--custom-primary-dark);
+    color: var(--custom-primary-dark);
+  }
+
+  article section.body a::before,
+  .content article .body a::before {
+    opacity: 1;
+    color: var(--custom-primary-dark);
+  }
+
+  article section.body a:hover,
+  .content article .body a:hover {
+    background-size: 100% 100%;
+    color: var(--custom-background-dark);
+    box-shadow: 0 3px 10px rgba(255, 255, 255, 0.2);
+  }
+
+  article section.body a:hover::before,
+  .content article .body a:hover::before {
+    opacity: 1;
+    color: var(--custom-background-dark);
+  }
+
+  /* Update heading markers for dark mode */
+  h1::before, h2::before, h3::before, h4::before, h5::before, h6::before {
+    color: var(--custom-secondary-dark);
+  }
+
+  /* --- Dark Navigation Styles --- */
+  header nav a:hover {
+    background-color: transparent; /* Override default link hover */
+    color: var(--custom-primary-dark); /* Use dark primary color for hover text */
+  }
+
+  header nav a::after {
+    background-color: var(--custom-accent-dark); /* Use dark accent color for underline */
+  }
+
+  /* --- Other Dark Mode Adjustments --- */
+  blockquote {
+    background-color: var(--custom-blockquote-bg-dark);
+    border-left-color: var(--custom-secondary-dark);
+    color: var(--custom-text-dark); /* Ensure text is light */
+  }
+
+  pre {
+    border-color: var(--custom-border-dark);
+    background-color: var(--custom-code-bg-dark);
+    color: var(--custom-text-dark); /* Ensure code text is light */
+  }
+
+  /* Ensure code within pre maintains light color */
+  pre code {
+     color: inherit;
+     background-color: transparent; /* Override default dark theme inline code background */
+  }
+
+  /* Adjust selection colors for dark mode if desired */
+  ::selection {
+     background: var(--custom-primary-dark); /* Example: Use dark primary for selection */
+     color: var(--custom-background-dark); /* Dark text on selection */
+  }
+  ::-moz-selection { /* Firefox */
+     background: var(--custom-primary-dark);
+     color: var(--custom-background-dark);
+  }
+}
+/* --- Page Specific Improvements --- */
+
+/* About Page Styling */
+.content article .body h1,
+.content article .body h2,
+.content article .body h3 {
+  margin-top: 2.5em; /* Add more space above headings */
+  margin-bottom: 1em;
+}
+
+.content article .body ul,
+.content article .body ol {
+  margin-bottom: 1.5em; /* Add space below lists */
+}
+
+/* Style for certificate/social shortcode outputs (assuming they render as lists/divs) */
+.content article .body .certificates-list, /* Example class - adjust if needed */
+.content article .body .socials-list { /* Example class - adjust if needed */
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Project Grid & Cards */
+.projects-grid,
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+  gap: 1.5rem; /* Space between cards */
+  padding: 0; /* Remove default list padding if any */
+  margin-top: 2em;
+}
+
+.project-card,
+.tool-card {
+  border: 1px solid var(--custom-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: var(--custom-background); /* Use background color */
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column; /* Stack content vertically */
+}
+
+.project-card:hover,
+.tool-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.project-title,
+.tool-title {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.4em; /* Slightly larger title */
+}
+.tool-title a { /* Ensure title link inherits color */
+  color: inherit;
+  border-bottom: none;
+}
+.tool-title a:hover {
+  color: var(--custom-primary); /* Use primary color on hover */
+  background-color: transparent;
+}
+
+
+.project-description,
+.tool-description {
+  margin-bottom: 1rem;
+  flex-grow: 1; /* Allow description to take up space */
+  color: #555; /* Slightly muted description text */
+}
+
+.project-technologies {
+  margin-bottom: 1rem;
+  font-size: 0.9em;
+}
+
+.tech-tag {
+  display: inline-block;
+  background-color: #eee; /* Light background for tags */
+  color: #333;
+  padding: 0.2em 0.6em;
+  border-radius: 4px;
+  margin-right: 0.5em;
+  margin-bottom: 0.5em;
+  font-size: 0.9em;
+}
+
+.project-links,
+.tool-platform,
+.tool-link {
+  margin-top: auto; /* Push links/platform info to the bottom */
+  padding-top: 1rem; /* Add space above links */
+  border-top: 1px solid var(--custom-border); /* Separator line */
+  font-size: 0.9em;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem; /* Space between links */
+  flex-wrap: wrap;
+}
+
+.project-link,
+.tool-link {
+  display: inline-flex; /* Align icon and text */
+  align-items: center;
+  gap: 0.4em; /* Space between icon and text */
+  border-bottom: none; /* Remove underline from card links */
+  color: var(--custom-primary); /* Use primary color for links */
+  font-weight: 500;
+}
+
+.project-link svg,
+.tool-link svg {
+  width: 1em; /* Consistent icon size */
+  height: 1em;
+  stroke-width: 2.5; /* Slightly thicker icons */
+}
+
+.project-link:hover,
+.tool-link:hover {
+  color: var(--custom-secondary); /* Use secondary color on hover */
+  background-color: transparent; /* No background hover */
+  text-decoration: underline; /* Add underline on hover */
+}
+
+.tool-platform {
+  color: #777;
+  border-top: none; /* No border for platform */
+  padding-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+
+/* --- Dark Mode Page Specific Overrides --- */
+@media (prefers-color-scheme: dark) {
+
+  /* About Page Dark */
+  .content article .body .certificates-list,
+  .content article .body .socials-list {
+     /* Add specific dark styles if needed */
+  }
+
+  /* Project/Tool Cards Dark */
+  .project-card,
+  .tool-card {
+    border-color: var(--custom-border-dark);
+    background-color: var(--custom-blockquote-bg-dark); /* Use a slightly lighter dark bg */
+  }
+
+  .project-card:hover,
+  .tool-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Darker shadow */
+  }
+
+  .project-description,
+  .tool-description {
+    color: #bbb; /* Lighter grey for description */
+  }
+
+  .tech-tag {
+    background-color: #444; /* Darker tag background */
+    color: #eee; /* Light tag text */
+  }
+
+  .project-links,
+  .tool-platform,
+  .tool-link {
+    border-top-color: var(--custom-border-dark);
+  }
+
+  .project-link,
+  .tool-link {
+    color: var(--custom-primary-dark);
+  }
+
+  .project-link:hover,
+  .tool-link:hover {
+    color: var(--custom-secondary-dark);
+  }
+
+  .tool-platform {
+    color: #aaa;
+  }
+
+  .tool-title a:hover {
+    color: var(--custom-primary-dark); /* Use dark primary color on hover */
+  }
+}
+/* --- About Page Refinements --- */
+
+/* Increase heading top margin further */
+.content article .body h1,
+.content article .body h2,
+.content article .body h3 {
+  margin-top: 3em; /* Increased top margin */
+  padding-bottom: 0.3em; /* Add a little space below heading text */
+  border-bottom: 1px solid var(--custom-border); /* Subtle separator line */
+}
+
+/* Custom styling for lists within the About page body */
+.content article .body ul {
+  list-style: none; /* Remove default bullets */
+  padding-left: 1em; /* Indent list */
+}
+
+.content article .body ul li {
+  position: relative;
+  padding-left: 1.5em; /* Space for custom marker */
+  margin-bottom: 0.75em; /* Space between list items */
+}
+
+/* Custom bullet using pseudo-element */
+.content article .body ul li::before {
+  content: '›'; /* Custom marker */
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--custom-secondary); /* Use secondary color */
+  font-weight: bold;
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+/* Placeholder styling for Certificates/Socials - Adjust selectors if needed */
+.certificates-list ul, /* Assuming shortcode renders a list inside this class */
+.socials-list ul {    /* Assuming shortcode renders a list inside this class */
+  display: flex; /* Example: display socials horizontally */
+  flex-wrap: wrap;
+  gap: 1em;
+  padding-left: 0; /* Reset padding for flex layout */
+}
+
+.certificates-list ul li,
+.socials-list ul li {
+  padding-left: 0; /* Reset padding */
+  margin-bottom: 0.5em;
+}
+
+.certificates-list ul li::before,
+.socials-list ul li::before {
+  content: none; /* Remove custom bullet if using flex */
+}
+
+/* --- Dark Mode About Page Refinements --- */
+@media (prefers-color-scheme: dark) {
+  .content article .body h1,
+  .content article .body h2,
+  .content article .body h3 {
+    border-bottom-color: var(--custom-border-dark);
+  }
+
+  .content article .body ul li::before {
+    color: var(--custom-secondary-dark);
+  }
+
+  /* Empty ruleset removed */
+}
+/* --- Series & Tags Page Improvements --- */
+
+/* Styling for Taxonomy List Pages (/series/, /tags/) using new layout */
+.taxonomy-badge-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem; /* Space between badges */
+  padding: 0;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.taxonomy-badge a {
+  display: inline-block;
+  padding: 0.5em 1em;
+  border: 1px solid var(--custom-border);
+  border-radius: 20px; /* Rounded corners for badge look */
+  background-color: #f8f8f8; /* Light background */
+  color: var(--custom-text);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  border-bottom: none; /* Override default link border */
+  font-size: 0.95em;
+}
+
+.taxonomy-badge a:hover {
+  background-color: var(--custom-primary);
+  color: var(--custom-link-hover-text);
+  border-color: var(--custom-primary);
+}
+
+.taxonomy-badge .count {
+  font-size: 0.9em;
+  color: #777;
+  margin-left: 0.3em;
+}
+.posts_listing li { /* General li styling, might affect other lists if .posts_listing is reused */
+  padding: 1.5em 0;
+  border-bottom: 1px solid var(--custom-border);
+  margin-bottom: 0;
+}
+.posts_listing li:last-child {
+  border-bottom: none;
+}
+.posts_listing li::before {
+  content: none; /* Remove default/custom bullet */
+}
+
+.posts_listing li h2 { /* Style H2 within list items */
+  margin-top: 0;
+  margin-bottom: 0.25em;
+  font-size: 1.5em;
+}
+.posts_listing li h2 a {
+  border-bottom: none;
+  color: inherit;
+}
+.posts_listing li h2 a:hover {
+  color: var(--custom-primary);
+  background-color: transparent;
+}
+
+.posts_listing li .date { /* Style .date within list items */
+  font-size: 0.9em;
+  color: #777;
+  margin-bottom: 0.75em;
+}
+
+.posts_listing li p { /* Style summary paragraph within list items */
+  margin-bottom: 0;
+  color: #555;
+}
+
+
+/* --- Dark Mode Series/Tags Overrides --- */
+@media (prefers-color-scheme: dark) {
+
+  /* Taxonomy List Dark */
+  .taxonomy-badge a {
+    border-color: var(--custom-border-dark);
+    background-color: #333;
+    color: var(--custom-text-dark);
+  }
+  .taxonomy-badge a:hover {
+    background-color: var(--custom-primary-dark);
+    color: var(--custom-link-hover-text-dark);
+    border-color: var(--custom-primary-dark);
+  }
+  .taxonomy-badge .count {
+    color: #aaa;
+  }
+
+  /* Term List Dark */
+  .posts_listing li {
+    border-bottom-color: var(--custom-border-dark);
+  }
+  .posts_listing li h2 a:hover {
+    color: var(--custom-primary-dark);
+  }
+  .posts_listing li .date {
+    color: #aaa;
+  }
+  .posts_listing li p {
+    color: #bbb;
+  }
+}
+.posts_listing { /* General styling for these lists */
+  list-style: none;
+  padding-left: 0;
+  margin-top: 2em;
+}
+
+.posts_listing li {
+  padding: 1.5em 0;
+  border-bottom: 1px solid var(--custom-border);
+  margin-bottom: 0;
+}
+.posts_listing li:last-child {
+  border-bottom: none;
+}
+.posts_listing li::before {
+  content: none; /* Remove default/custom bullet */
+}
+
+.posts_listing li h2 {
+  margin-top: 0;
+  margin-bottom: 0.25em;
+  font-size: 1.5em;
+}
+.posts_listing li h2 a {
+  border-bottom: none;
+  color: inherit;
+}
+.posts_listing li h2 a:hover {
+  color: var(--custom-primary);
+  background-color: transparent;
+}
+
+.posts_listing li .date {
+  font-size: 0.9em;
+  color: #777;
+  margin-bottom: 0.75em;
+}
+
+.posts_listing li p { /* Style the summary */
+  margin-bottom: 0;
+  color: #555;
+}
+
+
+/* --- Dark Mode Series/Tags Overrides --- */
+@media (prefers-color-scheme: dark) {
+
+  /* Taxonomy List Dark */
+  .taxonomy-badge a {
+    border-color: var(--custom-border-dark);
+    background-color: #333;
+    color: var(--custom-text-dark);
+  }
+  .taxonomy-badge a:hover {
+    background-color: var(--custom-primary-dark);
+    color: var(--custom-link-hover-text-dark);
+    border-color: var(--custom-primary-dark);
+  }
+  .taxonomy-badge .count {
+    color: #aaa;
+  }
+
+  /* Term List Dark */
+  .posts_listing li {
+    border-bottom-color: var(--custom-border-dark);
+  }
+  .posts_listing li h2 a:hover {
+    color: var(--custom-primary-dark);
+  }
+  .posts_listing li .date {
+    color: #aaa;
+  }
+  .posts_listing li p {
+    color: #bbb;
+  }
+}
+/* --- Homepage / Post List Improvements --- */
+
+main.list .list-item {
+  padding: 2em 0; /* Add vertical padding */
+  border-bottom: 1px solid var(--custom-border);
+}
+
+main.list .list-item:last-of-type {
+  border-bottom: none;
+}
+
+main.list .list-item .title { /* Target the wrapper div for title/meta */
+  margin-bottom: 0.5em;
+}
+
+main.list .list-item h1.title { /* Post title in list */
+  font-size: 1.6em; /* Slightly larger title */
+  margin-bottom: 0.1em;
+}
+main.list .list-item h1.title a {
+  border-bottom: none;
+  color: inherit;
+}
+main.list .list-item h1.title a:hover {
+  color: var(--custom-primary);
+  background-color: transparent;
+}
+
+main.list .list-item time { /* Metadata */
+  font-size: 0.9em;
+  color: #777;
+  display: block; /* Ensure it takes its own line */
+  margin-bottom: 1em;
+}
+
+main.list .list-item .description {
+  color: #555;
+  margin-bottom: 1em;
+  line-height: 1.6;
+}
+
+main.list .list-item .description p { /* Ensure paragraphs within description have no extra margin */
+    margin-bottom: 0;
+}
+
+main.list .list-item > a { /* "Read more" / "Read original" link */
+  display: inline-block;
+  font-weight: 500;
+  color: var(--custom-primary);
+  text-decoration: none;
+  border-bottom: none;
+}
+main.list .list-item > a:hover {
+  color: var(--custom-secondary);
+  text-decoration: underline;
+  background-color: transparent;
+}
+
+/* Linkblog specific styling in lists */
+main.list .list-item.link-blog {
+  background-color: #f9f9f9; /* Subtle background */
+  padding: 1.5em; /* Add padding */
+  margin: 1.5em 0; /* Add vertical margin */
+  border-radius: 8px;
+  border: 1px solid var(--custom-border);
+  border-left: 5px solid var(--custom-accent); /* Accent border */
+}
+main.list .list-item.link-blog time {
+    margin-bottom: 0.5em; /* Adjust spacing */
+}
+main.list .list-item.link-blog .description {
+    margin-bottom: 0.5em; /* Adjust spacing */
+    font-style: italic;
+}
+
+
+/* --- Individual Post Improvements (single.html) --- */
+
+article > .title { /* Wrapper for post title/meta */
+    margin-bottom: 2em;
+    padding-bottom: 1em;
+    border-bottom: 1px solid var(--custom-border);
+}
+article > .title h1.title { /* Post title */
+    margin-bottom: 0.2em;
+}
+article > .title .meta { /* Post metadata */
+    font-size: 0.95em;
+    color: #777;
+}
+
+article section.body { /* Main post content area */
+  line-height: 1.7; /* Improve readability */
+  font-size: 1.05em; /* Slightly larger base font for posts */
+}
+
+article section.body h1,
+article section.body h2,
+article section.body h3,
+article section.body h4,
+article section.body h5,
+article section.body h6 {
+  margin-top: 2em; /* Consistent heading spacing */
+  margin-bottom: 0.8em;
+}
+
+article section.body p {
+  margin-bottom: 1.2em; /* Paragraph spacing */
+}
+
+article section.body ul,
+article section.body ol {
+    margin-bottom: 1.2em;
+    padding-left: 2em; /* Standard list indent */
+}
+article section.body li {
+    margin-bottom: 0.5em;
+}
+
+/* Ensure custom list styling from About page doesn't conflict */
+article section.body ul li::before {
+    content: '* '; /* Revert to default theme bullet style if needed */
+    position: static; /* Reset position */
+    color: inherit;
+    font-weight: bold;
+    font-size: inherit;
+    line-height: inherit;
+}
+article section.body ul {
+    list-style: disc; /* Use standard disc bullets */
+    padding-left: 2em;
+}
+article section.body ul li {
+    padding-left: 0; /* Reset padding */
+}
+
+
+article section.body blockquote {
+    margin: 2em 0; /* More vertical space */
+    padding: 1em 1.5em;
+}
+
+article section.body pre {
+    margin: 2em 0; /* More vertical space */
+    padding: 1.5em;
+}
+
+article section.body img {
+    display: block; /* Center images */
+    margin: 2em auto; /* Add space around images */
+    border-radius: 4px; /* Slightly rounded corners */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Subtle shadow */
+    max-width: 100%;
+    height: auto;
+}
+
+/* Fix layout shifts by providing dimensions for list item images */
+main.list .list-item img,
+.list-item img {
+    width: 100%;
+    max-width: 200px; /* Consistent thumbnail width */
+    height: 150px; /* Fixed height to prevent layout shift */
+    object-fit: cover; /* Maintain aspect ratio while filling container */
+    border-radius: 4px;
+    margin-bottom: 1em;
+}
+
+/* Ensure images don't cause layout shifts */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Additional layout shift prevention */
+.list-item {
+    contain: layout; /* CSS containment to prevent layout shifts */
+}
+
+/* Reserve space for content to prevent shifts */
+main.list .list-item {
+    min-height: 200px; /* Reserve minimum space for each list item */
+}
+
+/* Prevent font loading from causing layout shifts */
+body {
+    font-display: swap; /* Use font-display swap for better loading */
+}
+
+/* Styling for elements below post content */
+#pagination {
+    margin-top: 3em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--custom-border);
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+#pagination a {
+    font-weight: 500;
+}
+
+/* Style series/tags links shown at bottom of post */
+.series-list, .tags { /* Assuming these are classes used by partials */
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 1px dashed var(--custom-border);
+    font-size: 0.9em;
+}
+.series-list h4, .tags h4 { /* Style headings if they exist */
+    margin-bottom: 0.5em;
+    font-size: 1.1em;
+}
+.series-list ul, .tags ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.series-list li::before, .tags li::before {
+    content: none; /* Remove bullets */
+}
+.series-list a, .tags a { /* Style like badges */
+    display: inline-block;
+    padding: 0.3em 0.8em;
+    border: 1px solid var(--custom-border);
+    border-radius: 15px;
+    background-color: #f8f8f8;
+    color: var(--custom-text);
+    text-decoration: none;
+    border-bottom: none;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.series-list a:hover, .tags a:hover {
+    background-color: var(--custom-primary);
+    color: var(--custom-link-hover-text);
+    border-color: var(--custom-primary);
+}
+
+
+/* --- Dark Mode Post/List Overrides --- */
+@media (prefers-color-scheme: dark) {
+
+  /* Post List Dark */
+  main.list .list-item {
+    border-bottom-color: var(--custom-border-dark);
+  }
+  main.list .list-item time {
+    color: #aaa;
+  }
+  main.list .list-item .description {
+    color: #bbb;
+  }
+  main.list .list-item > a {
+    color: var(--custom-primary-dark);
+  }
+  main.list .list-item > a:hover {
+    color: var(--custom-secondary-dark);
+  }
+  main.list .list-item.link-blog {
+    background-color: var(--custom-blockquote-bg-dark); /* Use darker bg */
+    border-color: var(--custom-border-dark);
+    border-left-color: var(--custom-accent-dark);
+  }
+
+  /* Individual Post Dark */
+  article > .title {
+    border-bottom-color: var(--custom-border-dark);
+  }
+  article > .title .meta {
+    color: #aaa;
+  }
+   article section.body img {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4); /* Darker shadow */
+  }
+
+  /* Bottom sections dark */
+   #pagination {
+    border-top-color: var(--custom-border-dark);
+  }
+  .series-list, .tags {
+    border-top-color: var(--custom-border-dark);
+  }
+  .series-list a, .tags a {
+    border-color: var(--custom-border-dark);
+    background-color: #333;
+    color: var(--custom-text-dark);
+  }
+  .series-list a:hover, .tags a:hover {
+    background-color: var(--custom-primary-dark);
+    color: var(--custom-link-hover-text-dark);
+    border-color: var(--custom-primary-dark);
+  }
+}
+/* --- Linkblog Single Page Styling --- */
+
+.linkblog-original-link {
+  margin-bottom: 2em; /* Space below the link */
+  padding: 0.75em 1.25em;
+  background-color: #f0f7fd; /* Light blue background */
+  border: 1px solid #cce5f9;
+  border-left: 5px solid var(--custom-primary); /* Use primary color for accent */
+  border-radius: 6px;
+  font-size: 0.95em;
+  display: flex; /* Align icon and text */
+  align-items: center;
+  gap: 0.6em;
+}
+
+.linkblog-original-link svg {
+  width: 1.1em;
+  height: 1.1em;
+  stroke-width: 2;
+  flex-shrink: 0; /* Prevent icon shrinking */
+}
+
+.linkblog-original-link a {
+  font-weight: 500;
+  color: var(--custom-primary);
+  border-bottom: 1px dashed var(--custom-primary); /* Subtle underline */
+  word-break: break-all; /* Allow long URLs to wrap */
+}
+
+.linkblog-original-link a:hover {
+  color: var(--custom-secondary);
+  border-bottom-style: solid;
+  background-color: transparent;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .linkblog-original-link {
+    background-color: #2a3b4d; /* Darker blue background */
+    border-color: #3a506b;
+    border-left-color: var(--custom-primary-dark);
+  }
+  .linkblog-original-link a {
+    color: var(--custom-primary-dark);
+    border-bottom-color: var(--custom-primary-dark);
+  }
+   .linkblog-original-link a:hover {
+    color: var(--custom-secondary-dark);
+  }
+}
+
+/* --- Open for Work Section Styling --- */
+
+.open-for-work-banner {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin: 2rem 0 3rem 0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.open-for-work-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--custom-primary), var(--custom-secondary));
+}
+
+.work-status {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.status-dot.available {
+  background-color: #10b981;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.3);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+.status-text {
+  font-weight: 600;
+  color: #059669;
+  font-size: 1.1rem;
+}
+
+.work-status h2 {
+  margin: 0.5rem 0 1rem 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+.work-status p {
+  font-size: 1.1rem;
+  color: #64748b;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-primary,
+.cta-secondary {
+  display: inline-block;
+  padding: 0.875rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+  font-size: 1rem;
+}
+
+.cta-primary {
+  background-color: var(--custom-primary);
+  color: white;
+  border-color: var(--custom-primary);
+}
+
+.cta-primary:hover {
+  background-color: var(--custom-secondary);
+  border-color: var(--custom-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cta-secondary {
+  background-color: transparent;
+  color: var(--custom-primary);
+  border-color: var(--custom-primary);
+}
+
+.cta-secondary:hover {
+  background-color: var(--custom-primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.work-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  border: 1px solid rgba(203, 213, 225, 0.8);
+  transition: transform 0.2s ease;
+}
+
+.highlight-item:hover {
+  transform: translateY(-2px);
+}
+
+.highlight-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.highlight-item span:last-child {
+  font-weight: 500;
+  color: #475569;
+}
+
+.blog-posts {
+  margin-top: 3rem;
+}
+
+.blog-posts h3 {
+  margin-bottom: 2rem;
+  color: #1e293b;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .open-for-work-banner {
+    padding: 2rem 1.5rem;
+    margin: 1.5rem 0 2rem 0;
+  }
+  
+  .work-status h2 {
+    font-size: 1.5rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .cta-primary,
+  .cta-secondary {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+  
+  .work-highlights {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .open-for-work-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    border-color: #475569;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  }
+  
+  .work-status h2 {
+    color: #f1f5f9;
+  }
+  
+  .work-status p {
+    color: #cbd5e1;
+  }
+  
+  .cta-primary {
+    background-color: var(--custom-primary-dark);
+    border-color: var(--custom-primary-dark);
+  }
+  
+  .cta-primary:hover {
+    background-color: var(--custom-secondary-dark);
+    border-color: var(--custom-secondary-dark);
+  }
+  
+  .cta-secondary {
+    color: var(--custom-primary-dark);
+    border-color: var(--custom-primary-dark);
+  }
+  
+  .cta-secondary:hover {
+    background-color: var(--custom-primary-dark);
+    color: var(--custom-background-dark);
+  }
+  
+  .highlight-item {
+    background-color: rgba(30, 41, 59, 0.6);
+    border-color: rgba(71, 85, 105, 0.8);
+  }
+  
+  .highlight-item span:last-child {
+    color: #cbd5e1;
+  }
+  
+  .blog-posts h3 {
+    color: #f1f5f9;
+  }
+}

@@ -1,0 +1,5 @@
+<ul>
+    {{ range $.Site.Data.socials }}
+    <li> {{ .name }}: <a href="{{.url}}" target="_blank">{{.profileName}}</a> </li>
+    {{ end }}
+</ul>

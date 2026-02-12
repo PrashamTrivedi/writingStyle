@@ -1,0 +1,25 @@
+{{- $dest := .Destination -}}
+{{- $text := .Text | safeHTML -}}
+{{- $title := .Title -}}
+{{- $isExternal := false -}}
+{{- $isHTTP := strings.HasPrefix $dest "http" -}}
+
+{{- if $isHTTP -}}
+  {{- $parsedURL := urls.Parse $dest -}} {{- /* Parse the URL */ -}}
+  {{- if $parsedURL.IsAbs -}} {{- /* Check if parsing was likely successful (heuristic) */ -}}
+    {{- $host := $parsedURL.Host -}}
+    {{- if and (ne $host "prashamhtrivedi.in") (not (strings.HasSuffix $host ".prashamhtrivedi.in")) -}}
+      {{- $isExternal = true -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+<a href="{{ $dest | safeURL }}"
+  {{- with $title }} title="{{ . }}"{{ end -}}
+  {{- if $isExternal }} target="_blank" rel="noopener"{{ end -}}
+>
+  {{- $text -}}
+  {{- if $isExternal -}}
+    {{- partial "icons/external-link.html" . -}}
+  {{- end -}}
+</a>

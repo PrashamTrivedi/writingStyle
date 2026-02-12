@@ -1,0 +1,33 @@
+<div class="projects-grid">
+    {{ range sort $.Site.Data.projects "weight" "name"}}
+    <div class="project-card">
+        <h2 class="project-title">{{ .name }}</h2>
+        <p class="project-description">{{ .description }}</p>
+        {{ if .technologies }}
+        <div class="project-technologies">
+            <strong>Technologies:</strong>
+            {{ range .technologies }}
+            <span class="tech-tag">{{ . }}</span>
+            {{ end }}
+        </div>
+        {{ end }}
+        <div class="project-links">
+            {{ if .url }}
+            <a href="{{ .url }}" target="_blank" class="project-link project-url">
+                {{ partial "icons/external-link.html" }} Project URL
+            </a>
+            {{ end }}
+            {{ if .source }}
+            <a href="{{ .source }}" target="_blank" class="project-link project-source">
+                 {{ partial "icons/github.html" }} Source Code
+            </a>
+            {{ end }}
+            {{ if .readMore }}
+            <a href="{{ .readMore }}" target="_blank" class="project-link project-readmore">
+                 {{ partial "icons/read-more.html" }} Read More
+            </a>
+            {{ end }}
+        </div>
+    </div>
+    {{ end }}
+</div>

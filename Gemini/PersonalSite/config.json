@@ -1,0 +1,158 @@
+{
+    "baseUrl": "/",
+    "title": "Prasham H Trivedi",
+    "author": "Prasham H Trivedi",
+    "canonifyUrls": false,
+    "enableRobotsTXT": true,
+    "languageCode": "en",
+    "theme": "archie",
+    "enableEmoji": true,
+    "services": {
+        "googleAnalytics": {
+            "ID": "G-PT1V2PG5JS"
+        }
+    },
+    "pagination": {
+        "pagerSize": 15
+    },
+    "params": {
+        "description": " Senior Software Engineer & AI Development Expert",
+        "title": "Prasham H Trivedi",
+        "mode": "auto",
+        "customCSS": [
+            "css/custom.css"
+        ]
+    },
+    "sitemap": {
+        "changefreq": "weekly",
+        "disable": true,
+        "priority": 0.8
+    },
+    "taxonomies": {
+        "series": "series",
+        "tag": "tags"
+    },
+    "related": {
+        "includeNewer": true,
+        "indices": [
+            {
+                "name": "description",
+                "weight": 10
+            },
+            {
+                "name": "series",
+                "weight": 100
+            },
+            {
+                "name": "date",
+                "weight": 80
+            },
+            {
+                "name": "tags",
+                "weight": 10
+            }
+        ],
+        "threshold": 1,
+        "toLower": true
+    },
+    "menu": {
+        "main": [
+            {
+                "name": "About",
+                "url": "/about",
+                "weight": 1000
+            },
+            {
+                "name": "Posts",
+                "url": "/posts",
+                "weight": 1
+            },
+            {
+                "name": "Work with Me",
+                "url": "/work",
+                "weight": 2
+            },
+            {
+                "name": "Projects",
+                "weight": 3,
+                "url": "/projects"
+            },
+            {
+                "name": "Tools",
+                "weight": 4,
+                "url": "/tools"
+            },
+            {
+                "name": "RSS",
+                "url": "/index.xml",
+                "weight": 1001
+            }
+        ]
+    },
+    "minify": {
+        "disableCSS": false,
+        "disableHTML": false,
+        "disableJS": false,
+        "disableJSON": false,
+        "disableSVG": false,
+        "disableXML": false,
+        "css": {
+            "precision": 0
+        },
+        "html": {
+            "keepComments": false,
+            "keepConditionalComments": true,
+            "keepDefaultAttrVals": true,
+            "keepDocumentTags": true,
+            "keepEndTags": true,
+            "keepQuotes": false,
+            "keepWhitespace": false
+        },
+        "js": {
+            "keepVarNames": false,
+            "noNullishOperator": false,
+            "precision": 0
+        },
+        "json": {
+            "precision": 0
+        },
+        "svg": {
+            "precision": 0
+        },
+        "xml": {
+            "keepWhitespace": false
+        }
+    },
+    "caches": {
+        "assets": {
+            "maxAge": "3600h"
+        },
+        "getcsv": {
+            "maxAge": "3600h"
+        },
+        "getjson": {
+            "maxAge": "3600h"
+        },
+        "getresource": {
+            "maxAge": "3600h"
+        },
+        "images": {
+            "maxAge": "3600h"
+        },
+        "modules": {
+            "maxAge": "3600h"
+        }
+    },
+    "imaging": {
+        "quality": 85,
+        "resampleFilter": "lanczos",
+        "anchor": "smart"
+    },
+    "markup": {
+        "goldmark": {
+            "renderer": {
+                "unsafe": true
+            }
+        }
+    }
+}

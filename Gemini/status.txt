@@ -1,0 +1,6 @@
+Task Complete.
+- Analyzed Personal Blog.
+- Analyzed MountMeghdoot.
+- Analyzed AI with us.
+- Generated writing_style_report.md
+- Generated writing_style_guide.md

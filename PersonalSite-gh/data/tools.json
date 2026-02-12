@@ -1,0 +1,56 @@
+{
+    "hmacValidator": {
+        "name": "HMAC Validator",
+        "description": "A simple utility to validate HMAC signatures",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-httphmacvalidator.web.val.run"
+    },
+    "taskPrioritizer": {
+        "name": "Task Prioritizer",
+        "description": "Prioritizing the tasks based on given criteria, using OpenAI API",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-taskprioritizer.val.run"
+    },
+    "valReadmeGenerator": {
+        "name": "Val Town README Generator",
+        "description": "A simple utility to generate a README file for Val Town projects, using OpenAI API",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-valreadmegenerator.val.run/"
+    },
+    "passwordGenerator": {
+        "name": "Password Generator",
+        "description": "A simple password generator that generates a password from given text",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-passwordgen.web.val.run"
+    },
+    "mdToRt": {
+        "name": "Markdown to Rich Text",
+        "description": "A simple utility to convert markdown to rich text",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-mdtort.web.val.run"
+    },
+    "tokenCounter": {
+        "name": "Token Counter",
+        "description": "A simple utility to count the number of tokens in a given text, Using Anthropic and Gemini APIs. Inspired from Simon Willison's [tool](https://tools.simonwillison.net/claude-token-counter) and [X post](https://x.com/simonw/status/1853939393524084789)",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-tokencounter.web.val.run"
+    },
+    "tokenCounterGithubSpark": {
+        "name": "Token Counter (Github Spark)",
+        "description": "Same as token counter, but runs on Github Spark",
+        "platform": "Github Spark (Preview)",
+        "url": "https://spark.githubnext.com/sparks/29622255-039c-4342-baa7-8c98187884f4?fullscreen=1"
+    },
+    "denoScriptGenerator": {
+        "name": "Deno Script Generator",
+        "description": "A simple utility to generate a Deno script using Claude 3.5 sonnet",
+        "platform": "Github Gist",
+        "url": "https://gist.github.com/PrashamTrivedi/de03e42cb5d53eb06d7089d107c50680"
+    },
+    "summarizeHn": {
+        "name": "Summarize HN",
+        "description": "A simple utility to summarize Hacker News articles, using Gemini Models. Inspired from [Simon Willison's TIL](https://til.simonwillison.net/llms/claude-hacker-news-themes), [Prompt Inspiration](https://simonwillison.net/2024/Jun/21/search-based-rag/#annotated-final-script)",
+        "platform": "val.town",
+        "url": "https://prashamtrivedi-summarizehn.web.val.run"
+    }
+}

@@ -1,0 +1,12 @@
+{{ partial "header.html" . }}
+<section id="content">
+    <h1>All Series</h1> <!-- Add a title -->
+    <div class="taxonomy-badge-container"> <!-- Container for flex layout -->
+        {{ range sort .Site.Taxonomies.series "Count" "desc"}}
+        <div class="taxonomy-badge"> <!-- Individual badge -->
+             <a href="{{ .Page.Permalink }}">{{ .Page.Title }} <span class="count">({{ .Count }})</span></a>
+        </div>
+        {{ end }}
+    </div>
+</section>
+{{ partial "footer.html" . }} <!-- Add footer if needed -->

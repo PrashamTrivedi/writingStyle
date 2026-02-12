@@ -1,0 +1,16 @@
+{{ $related := .Site.RegularPages.Related . | first 3 }}
+{{ with $related }}
+<h3>See Also</h3>
+<ul>
+    {{ range . }}
+    <li>
+        {{if .Draft }} <span class="draft-label">DRAFT</span>  
+					{{ end }}
+        <a href="{{ .RelPermalink }}">
+            {{if and (.Draft) (hugo.IsProduction)}}
+						Coming Soon&hellip;
+                        {{else}}
+        {{ .Title }} {{end}}</a></li>
+    {{ end }}
+</ul>
+{{ end }}

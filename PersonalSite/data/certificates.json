@@ -1,0 +1,39 @@
+{
+    "AWS_SAA_C02": {
+        "name": "AWS Solution Architect Associate",
+        "issuer": "Amazon Web Services",
+        "from": "September 2020",
+        "to": "September 2023",
+        "url": "https://www.credly.com/badges/459aacb5-a71b-4515-8b94-491d930a111f/public_url"
+    },
+    "Redis_RU_101": {
+        "name": "Redis Labs | RU101: Introduction to Redis Data Structures",
+        "issuer": "Redis Labs",
+        "from": "February 2020",
+        "url": "https://university.redislabs.com/certificates/user/41643/course/course-v1:redislabs+RU101+2020_01"
+    },
+    "Redis_RU_201": {
+        "name": "Redis Labs | RU201: RediSearch",
+        "issuer": "Redis Labs",
+        "from": "November 2020",
+        "url": "https://university.redislabs.com/certificates/6dcee6908e0048d9912aca24284cf2e5"
+    },
+    "Redis_RU_330": {
+        "name": "Redis Labs | RU301: Redis Security",
+        "issuer": "Redis Labs",
+        "from": "October 2020",
+        "url": "https://university.redislabs.com/certificates/user/41643/course/course-v1:redislabs+RU330+2020_06"
+    },
+    "MongoDB Basics":{
+        "name":"M001-MongoDB Basics",
+        "issuer":"MongoDB",
+        "from":"June 2022",
+        "url":"https://university.mongodb.com/course_completion/93b63219-161b-47f1-ab88-6987bc558fe5/printable?format=img"
+    },
+    "Redis_RU_204":{
+        "name":"Redis Labs | RU204: Storing, Querying, and Indexing JSON at Speed",
+        "issuer":"Redis Labs",
+        "from":"September 2022",
+        "url":"https://university.redis.com/certificates/832384c162f04f458840fe2a06aa3363"
+    }
+}

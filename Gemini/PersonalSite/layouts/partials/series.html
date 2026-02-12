@@ -1,0 +1,13 @@
+<br>
+<h3>Series</h3>
+{{ $taxo := "series" }}
+<!-- Use the plural form here -->
+<div id="{{ $taxo }}">
+    {{ range .Param $taxo }}
+    {{ $name := . }}
+    {{ with $.Site.GetPage (printf "/%s/%s" $taxo ($name | urlize)) }}
+    <a href="{{ .Permalink }}"> - {{ $name }}</a>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    {{ end }}
+    {{ end }}
+</div>

@@ -1,0 +1,80 @@
+# Prasham H Trivedi - AI-Powered Serverless Solutions Consultant
+
+> Senior Software Engineer specializing in serverless architecture, AI/LLM integration, and developer tooling. 15+ years building scalable cloud-native applications. Expert in AWS Lambda, DynamoDB, and AI-assisted development workflows. Available for consulting on serverless migrations, AI integrations, and technical rescue missions.
+
+## Core Expertise & Services
+
+### Serverless Architecture Consulting
+- [Resume & Professional Background](https://prashamhtrivedi.in/) - 15+ years experience, AWS certified, serverless specialist
+- [From Zero to Production: AI-Powered Development](https://prashamhtrivedi.in/post/rebuilding_invoice_system/) - 48-hour system rebuild using 90% AI-generated code
+- [Streamlining Invoice Management with Serverless](https://prashamhtrivedi.in/invoicer/) - Cost-effective serverless business automation
+
+### AI/LLM Integration & Development
+- [LLM Development Lessons from the Frontlines](https://prashamhtrivedi.in/llm_dev_lessons/) - Practical AI-assisted development strategies and tools
+- [AI Agentic Workflow Insights](https://prashamhtrivedi.in/ai_agentic_workflow_andrew_ng/) - Andrew Ng's patterns applied to real development
+- [SourceSailor CLI Tool](https://prashamhtrivedi.in/introducing_sourcesailor.html) - AI-powered codebase analysis tool for developers
+
+### Developer Tools & Code Analysis
+- [SourceSailor on GitHub](https://github.com/PrashamTrivedi/SourceSailor-CLI) - NPM package for understanding unfamiliar codebases with AI
+- [ValTown MCP Server](https://github.com/PrashamTrivedi/valtown-mcp-server) - Model Context Protocol server for AI-assisted development
+- [ComputerUseAgent](https://github.com/PrashamTrivedi/ComputerUseAgent) - Deno-based CLI for AI-powered file editing and command execution
+
+### Technical Architecture & Best Practices
+- [Choose Boring Technology Philosophy](https://prashamhtrivedi.in/boringtech/) - Strategic technology selection for business success
+- [Share Specs, Not Execution](https://prashamhtrivedi.in/share-specs-not-execution/) - Effective technical communication strategies
+- [Jest, ESM Technical Solutions](https://prashamhtrivedi.in/jest_esm/) - Solving complex JavaScript ecosystem challenges
+
+### Code Quality & Development Insights
+- [Code Assistants Analysis](https://prashamhtrivedi.in/code-assistants-blurring-line/) - Comparing AI coding tools and workflows
+- [GitHub Copilot RAG Experiment](https://prashamhtrivedi.in/github-copilot-rag-app/) - Practical AI application development
+- [The Interruptible Programmer](https://prashamhtrivedi.in/interruptible_programmer/) - Modern development workflow optimization
+
+## Business Context
+
+### Consulting Services Available
+- **Serverless Architecture Design**: AWS Lambda, API Gateway, DynamoDB solutions
+- **AI Integration Projects**: LLM-powered applications, automation tools
+- **Technical Rescue Missions**: Legacy system modernization, performance optimization
+- **Developer Productivity Tools**: Custom CLI utilities, workflow automation
+- **Code Quality Audits**: Architecture reviews, best practices implementation
+
+### Technical Stack Expertise
+- **Cloud**: AWS (Lambda, API Gateway, DynamoDB, SES, SNS, SQS, Cognito)
+- **Languages**: TypeScript, JavaScript, Python, GoLang, Kotlin, Java
+- **AI/LLM**: OpenAI API, Anthropic Claude, Google Gemini, custom integrations
+- **Databases**: MongoDB, PostgreSQL, Redis, SQLite
+- **Tools**: Docker, Serverless Framework, AWS CDK, Model Context Protocol
+
+### Industry Experience
+- **15+ years** software engineering across SaaS, Edu-Tech, E-Commerce
+- **AWS Solutions Architect Associate** certified
+- **MongoDB Consulting Engineer** experience
+- **Team leadership** and cross-functional collaboration
+- **Startup to enterprise** scaling experience
+
+### Contact & Availability
+- **Email**: contact@prashamhtrivedi.in
+- **GitHub**: [PrashamTrivedi](https://github.com/PrashamTrivedi)
+- **LinkedIn**: [prasham-trivedi-71521724](https://www.linkedin.com/in/prasham-trivedi-71521724/)
+- **Available for**: 6-12 month contracts, technical consulting, AI integration projects
+
+## Optional
+
+### Recent Projects & Innovations
+- [Blog Updates & Technical Insights](https://prashamhtrivedi.in/updates_0924/) - Latest technical explorations and tool developments
+- [AI Impact on Developer Jobs](https://prashamhtrivedi.in/ai_impact_jobs/) - Industry analysis and career strategy
+- [Software Engineering Philosophy](https://prashamhtrivedi.in/software_is_bananas/) - Kent Beck insights on agile development
+
+### Technical Philosophy
+- **Pragmatic over Perfect**: Choose "least worst" solutions that solve business problems
+- **AI-Augmented Development**: 90% AI code generation with 10% human oversight
+- **Boring Technology**: Proven solutions over innovative complexity
+- **Documentation-Driven**: Clear specs before execution
+- **Cost-Conscious Architecture**: Optimize for business sustainability
+
+### Areas of Specialization
+- Enterprise social networking platforms (Multi-tenant SaaS)
+- Invoice and business automation systems
+- CLI tools and developer productivity enhancement
+- Cross-platform mobile applications (Android/iOS)
+- API design and microservices architecture

@@ -1,0 +1,7 @@
+{{- $gistUser := index .Params 0 -}}
+{{- $gistId := index .Params 1 -}}
+{{- $gistFile := "" -}}
+{{- if len .Params | eq 3 -}}
+  {{- $gistFile = index .Params 2 -}}
+{{- end -}}
+<script src="https://gist.github.com/{{ $gistUser }}/{{ $gistId }}.js{{- if $gistFile -}}?file={{ $gistFile }}{{- end -}}"></script>

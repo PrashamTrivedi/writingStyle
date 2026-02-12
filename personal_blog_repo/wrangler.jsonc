@@ -1,0 +1,15 @@
+{
+  // Cloudflare Workers configuration with automatic GitHub integration
+  "name": "personalsite-drafts",
+  "compatibility_date": "2025-01-24",
+  "main": "src/index.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "ENVIRONMENT": "preview"
+  },
+  // Enable preview URLs for draft/branch deployments
+  "preview_urls": true
+}

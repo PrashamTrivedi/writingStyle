@@ -1,0 +1,25 @@
+{{ partial "taxonomyHeader.html" . }}
+
+<section id=content>
+    <ul class=posts_listing>
+        {{ range .Pages }}
+        {{ if not .Params.hide }}
+        <li class="nobullet">
+            <h2><a href="{{ .Permalink }}">{{ if eq .Type "Linkblog" }} 🔗 {{ end }}{{ if eq .Type "case-study" }} 💼 {{ end }}{{ .Title }}</a></h2>
+            <div class=date>
+                {{if not .Date.IsZero }}
+                {{ .Date.Format (.Site.Params.dateform | default "January 2006") }} · {{ .ReadingTime }} minute read
+                {{end}}
+            </div>
+            {{ .Summary }}
+        </li>
+        {{ end }}
+        {{ end }}
+    </ul>
+
+   
+</section>
+
+
+
+{{ partial "footer.html" . }}

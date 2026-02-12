@@ -1,0 +1,16 @@
+<ul>
+    {{ range $.Site.Data.certificates }}
+    <li class="nobullet">
+        <h2>
+            <a href="{{.url}}" target="_blank">{{.name}}</a>
+        </h2>
+        <div>
+            Issued By: {{.issuer}}<br>
+            From: {{.from}}
+            {{if .to }}
+            To: {{.to}}
+            {{end}}
+        </div>
+    </li>
+    {{ end }}
+</ul>

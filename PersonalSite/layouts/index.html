@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+{{ partial "header.html" . }}
+
+<body>
+	<div class="content">
+		{{ partial "head.html" . }}
+
+		<main class="list">
+			<div class="site-description">
+				{{- if isset .Site.Params "subtitle" -}}
+				<p>{{ .Site.Params.Subtitle | markdownify }}</p>
+				{{- end -}}
+			</div>
+			
+			<!-- Open for Work Section -->
+			<section class="open-for-work-banner">
+				<div class="work-status">
+					<div class="status-indicator">
+						<span class="status-dot available"></span>
+						<span class="status-text">Available for New Projects</span>
+					</div>
+					<h2>Ready to Transform Your Business with Modern Technology?</h2>
+					<p>I'm accepting new clients for 2025. Specializing in serverless architecture, AI integration, and custom development solutions.</p>
+					<div class="cta-buttons">
+						<a href="mailto:contact@prashamhtrivedi.in" class="cta-primary">Get in Touch</a>
+						<a href="/work" class="cta-secondary">View Services</a>
+					</div>
+				</div>
+				<div class="work-highlights">
+					<div class="highlight-item">
+						<span class="highlight-icon">🚀</span>
+						<span>Serverless Architecture</span>
+					</div>
+					<div class="highlight-item">
+						<span class="highlight-icon">🤖</span>
+						<span>AI Integration</span>
+					</div>
+					<div class="highlight-item">
+						<span class="highlight-icon">📱</span>
+						<span>Custom Development</span>
+					</div>
+					<div class="highlight-item">
+						<span class="highlight-icon">☁️</span>
+						<span>Cloud Solutions</span>
+					</div>
+				</div>
+			</section>
+
+			<!-- Blog Posts Section -->
+			<section class="blog-posts">
+				<h3>Latest Posts</h3>
+				{{ $pages := .Site.RegularPages }}
+				{{ $paginator := .Paginate (where $pages "Params.hidden" "ne" true) }}
+				{{ range $paginator.Pages }}
+				<section class="list-item {{ if eq .Type " Linkblog" }}link-blog{{ end }}">
+					<h1 class="title">
+						<a href="{{ if and (.Draft) (hugo.IsProduction) }}/drafts{{else}}{{ .RelPermalink }}{{end}}">
+							{{if and (.Draft) (hugo.IsProduction)}}Coming Soon
+							{{else}}
+							{{ if eq .Type "Linkblog" }}🔗 {{end}}
+							{{ if eq .Type "case-study" }}💼 {{end}}{{.Title}}
+							{{end}}
+						</a>
+					</h1>
+					<time>
+						{{ if .Draft }}
+						<span class="draft-label">DRAFT</span>
+						{{else}}
+						{{ dateFormat "Jan 2, 2006" .Date }}, {{ .ReadingTime }} minute read
+						{{end}}
+					</time>
+					<br>
+					<div class="description">
+						{{if and (.Draft) (hugo.IsProduction)}}
+						Coming Soon&hellip;
+						{{else if isset .Params "description" }}
+						{{ .Description }}
+						{{else if eq .Type "Linkblog" }}
+						{{ .Content }}
+						{{ else }}
+						{{ .Summary }}&hellip;
+						{{ end }}
+					</div>
+					{{ if eq .Type "Linkblog" }}
+					<a href="{{ .Params.OriginalUrl }}" target="_blank">{{ if .Params.ReadOriginalText}}
+						{{.Params.ReadOriginalText}} {{ else }}Read original {{end}} ⟶</a>
+
+					{{ else }}
+					<a href="{{ if and (.Draft) (hugo.IsProduction) }} /drafts  {{else}} {{ .RelPermalink }} {{end}}">Read
+						more ⟶</a>
+
+					{{ end }}
+				</section>
+				{{ end }}
+				{{ template "partials/paginator.html" . }}
+			</section>
+		</main>
+		{{ partial "footer.html" . }}
+	</div>
+
+	<!-- Structured Data for Professional Services -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "ProfessionalService",
+		"name": "Prasham H Trivedi - Technology Consultant",
+		"description": "Technology consultant specializing in serverless architecture, AI integration, and mobile development",
+		"provider": {
+			"@type": "Person",
+			"name": "Prasham H Trivedi",
+			"url": "https://prashamhtrivedi.in",
+			"sameAs": [
+				"https://www.linkedin.com/in/prasham-trivedi-71521724/",
+				"https://github.com/PrashamTrivedi",
+				"https://twitter.com/prashhtrivedi"
+			]
+		},
+		"serviceType": [
+			"Serverless Architecture",
+			"AI Integration",
+			"Mobile Development",
+			"Technology Consulting"
+		],
+		"areaServed": "Global",
+		"url": "https://prashamhtrivedi.in",
+		"telephone": "",
+		"email": "contact@prashamhtrivedi.in"
+	}
+	</script>
+</body>
+
+</html>

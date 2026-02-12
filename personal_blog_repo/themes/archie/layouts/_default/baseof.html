@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+{{- partial "header.html" . -}}
+
+<body>
+    <div class="content">
+        {{- partial "head.html" . -}}
+        {{- block "main" . }}{{- end }}
+        {{- partial "footer.html" . -}}
+    </div>
+    {{ if and (eq .Draft true) (hugo.IsProduction)   }}
+    {{ $js := resources.Get "js/draft.js"  }}
+    {{ $draftJs := $js |  resources.Minify }}
+    <script src="{{ $draftJs.RelPermalink }}" integrity="{{ $draftJs.Data.Integrity }}"></script>
+    {{ end }}
+    
+    
+</body>
+
+</html>

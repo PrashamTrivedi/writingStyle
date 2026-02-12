@@ -1,0 +1,10 @@
+- name: YAC
+  package: com.celites.yac
+  icon: ../assets/yac_icon_small.png
+  smallicon: ../assets/yac_icon_small.png
+  
+- name: ShareChannels For PushBullet
+  package: com.celites.sharechannels
+  icon: ../assets/sharechannels.png
+  smallicon: ../assets/sharechannels_small.png
+

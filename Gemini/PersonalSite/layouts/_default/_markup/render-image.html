@@ -1,0 +1,21 @@
+{{- $image := .Page.Resources.GetMatch .Destination -}}
+{{- $alt := .PlainText | safeHTML -}}
+{{- $title := .Title | safeHTML -}}
+
+{{- if $image -}}
+  {{- $resized := $image.Resize "800x600" -}}
+  <img src="{{ $resized.RelPermalink }}" 
+       alt="{{ $alt }}" 
+       width="{{ $resized.Width }}" 
+       height="{{ $resized.Height }}"
+       loading="lazy"
+       decoding="async"
+       {{ with $title }}title="{{ . }}"{{ end }}>
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}" 
+       alt="{{ $alt }}" 
+       loading="lazy"
+       decoding="async"
+       style="max-width: 100%; height: auto;"
+       {{ with $title }}title="{{ . }}"{{ end }}>
+{{- end -}}

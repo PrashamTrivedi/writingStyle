@@ -1,0 +1,21 @@
+image:
+  file: .gitpod.Dockerfile
+gitConfig:
+  alias.psh: push && push --tags && stash clear
+  alias.pll: stash && pull && stash pop
+
+
+tasks:
+  - name: Setup git
+    command: git config user.name $GITHUB_USER_NAME && git config user.email $GITHUB_USER_EMAIL
+  - name: Run Hugo Server
+    command: hugo server -D -F --baseUrl $(gp url 1313) --appendPort=false --liveReloadPort=443 --bind=0.0.0.0 --poll=1s
+
+
+ports:
+  - port: 1313
+    onOpen: open-browser
+
+vscode:
+  extensions: 
+    - fivethree.vscode-hugo-snippets 

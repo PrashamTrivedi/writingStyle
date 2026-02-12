@@ -1,0 +1,151 @@
+{
+    "PromptLib": {
+        "name": "PromptLib",
+        "description": "A library to help you manage your prompts. Add them once and use them everywhere. With infinite variations and versions.",
+        "source": "https://github.com/PrashamTrivedi/PromptLib/",
+        "technologies": [
+            "Typescript",
+            "AWS Lambda",
+            "AWS Serverless",
+            "AWS DynamoDB",
+            "Vercel",
+            "OpenAI Apis"
+        ],
+        "url": "https://promptlib.prashamhtrivedi.in/",
+        "weight": 1
+    },
+    "ComputerUseAgent": {
+        "name": "Computer Use Agent",
+        "description": "An agentic CLI which uses claude's computer use tool to help manage your tasks.",
+        "source": "https://github.com/PrashamTrivedi/ComputerUseAgent",
+        "technologies": [
+            "Deno",
+            "Claude APIs",
+            "Agentic Development"
+        ],
+        "weight": 2
+    },
+    "valtownMcpServer": {
+        "name": "Val Town MCP Server",
+        "description": "A server to run mcp server on valtown",
+        "source": "https://github.com/PrashamTrivedi/valtown-mcp-server",
+        "technologies": [
+            "Deno",
+            "Val town",
+            "Typescript",
+            "Model Context Protocol",
+            "Val Town",
+            "Claude"
+        ],
+        "weight": 2
+    },
+    "SourceSailor": {
+        "name": "SourceSailor-CLI",
+        "description": "A tool to help you navigate through your source code",
+        "source": "https://github.com/PrashamTrivedi/SourceSailor-CLI",
+        "technologies": [
+            "NodeJS",
+            "Yargs",
+            "OpenAI Apis"
+        ],
+        "url": "https://www.npmjs.com/package/sourcesailor?activeTab=readme",
+        "readMore": "../introducing_sourcesailor.html",
+        "weight": 2
+    },
+    "JobJigsaw": {
+        "name": "JobJigsaw",
+        "description": "A Tool I have made to use LLMs to aid in my Job Search",
+        "source": "https://github.com/PrashamTrivedi/Jobjigsaw",
+        "technologies": [
+            "NodeJS",
+            "ExpressJS",
+            "Typescript",
+            "React",
+            "Swagger",
+            "Docker",
+            "AWS",
+            "OpenAI Apis",
+            "NextJS"
+        ],
+        "weight": 1
+    },
+    "Git Config Provider": {
+        "name": "Git Config Provider",
+        "description": "A Command line utility to add configuration based on chosen git remote,",
+        "source": "https://github.com/PrashamTrivedi/gitconfig-provider",
+        "readMore": "../gitconfig-provider.html",
+        "technologies": [
+            "Go Language",
+            "Go CLI",
+            "Git",
+            "Cobra CLI"
+        ],
+        "weight": 5
+    },
+    "Gophercies": {
+        "name": "Gophercies",
+        "description": "My Own solution of Jon Calhoun's Gophercies",
+        "source": "https://github.com/PrashamTrivedi/Gophercises",
+        "technologies": [
+            "Go Language",
+            "Go Cources",
+            "Git",
+            "Go Modules",
+            "Go Databases"
+        ],
+        "weight": 8
+    },
+    "SAA Notes": {
+        "name": "Notes for AWS Solution Architects",
+        "description": "My notes to AWS SAA C002 Cource",
+        "readMore": "../creating_notes_site.html",
+        "weight": 12,
+        "url": "https://notes.prashamhtrivedi.in/saa/index.html",
+        "source": "https://github.com/PrashamTrivedi/AWS_C002_Notes",
+        "technologies": [
+            "NodeJS",
+            "Markdown",
+            "Github Actions",
+            "AWS",
+            "S3",
+            "Route 53",
+            "CloudFront"
+        ]
+    },
+    "Room Upgrade Helper": {
+        "name": "Room Upgrade Helper",
+        "description": "A Gradle plugin to help you finding out right queries when you upgrade your room schemas.",
+        "url": "",
+        "weight": 100,
+        "readMore": "",
+        "source": "https://github.com/PrashamTrivedi/AWSDemo",
+        "technologies": [
+            "Gradle",
+            "Kotlin"
+        ]
+    },
+    "FCM Utils": {
+        "name": "FCM Utils",
+        "description": "A Server side utility to send FCM Messages",
+        "url": "https://prashamtrivedi.github.io/fcmutils/",
+        "readMore": "",
+        "weight": 50,
+        "source": "https://github.com/PrashamTrivedi/fcmutils",
+        "technologies": [
+            "Firebase Cloud Messaging",
+            "Vue JS"
+        ]
+    },
+    "workspaceManager": {
+        "name": "Workspace Manager",
+        "description": "A web interface to manage VSCode workspaces",
+        "url": "https://gist.github.com/PrashamTrivedi/b671efab22c61eef5555a6d2963dbd5b",
+        "weight": 3,
+        "technologies": [
+            "Deno",
+            "Typescript",
+            "React"
+        ],
+        "source": "https://gist.github.com/PrashamTrivedi/b671efab22c61eef5555a6d2963dbd5b"
+    }
+}

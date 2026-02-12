@@ -1,0 +1,25 @@
+- name: Github
+  class: fa fa-github
+  icon: ../assets/GitHub.png
+  profileName: PrashamTrivedi
+  text: 
+  whiteicon: ../assets/GitHubWhite.png
+  url: https://github.com/PrashamTrivedi
+- name: Twitter
+  class: fa fa-twitter
+  icon: ../assets/Twitter.png
+  profileName: prashhtrivedi
+  text: 
+  whiteicon: ../assets/Twitter.png
+  url: https://twitter.com/prashhtrivedi
+- name: Email
+  icon: ../assets/GooglePlus.png
+  whiteicon: ../assets/GooglePlusWhite.png
+  url: mailto:contact@prashamhtrivedi.in
+  profileName: contact@prashamhtrivedi.in
+  class: material-icons
+  text: email
+- name: LinkedIn
+  url: https://www.linkedin.com/in/prasham-trivedi-71521724/
+  profileName: Prasham Trivedi
+

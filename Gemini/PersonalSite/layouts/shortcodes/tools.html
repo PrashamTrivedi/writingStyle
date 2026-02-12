@@ -1,0 +1,24 @@
+<p>Miscellaneous little tools that I have created. Mostly with the assistance of LLMs.</p>
+
+<div class="tools-grid">
+    {{ range sort $.Site.Data.tools "name"}}
+    <div class="tool-card">
+        <h3 class="tool-title">
+            {{ if .url }}
+            <a href="{{.url}}" target="_blank">{{.name}}</a>
+            {{ else }}
+            {{ .name }}
+            {{ end }}
+        </h3>
+        <p class="tool-description">{{.description | markdownify }}</p>
+        <div class="tool-platform">
+            Platform: {{ .platform }}
+        </div>
+        {{ if .url }}
+        <a href="{{.url}}" target="_blank" class="tool-link">
+            {{ partial "icons/external-link.html" }} View Tool
+        </a>
+        {{ end }}
+    </div>
+    {{ end }}
+</div>

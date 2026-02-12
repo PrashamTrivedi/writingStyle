@@ -1,0 +1,14 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  image: prashhtrivedi/hugo_firebsae:0.80.0
+  script:
+    # build site
+    - cd ${CI_PROJECT_DIR}
+    - hugo
+    # upload
+    - firebase deploy --project myblog-39e89 --only hosting:myblog-39e89 --token ${FIREBASE_TOKEN}
+  only:
+    - master

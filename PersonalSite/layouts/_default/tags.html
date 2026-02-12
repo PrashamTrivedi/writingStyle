@@ -1,0 +1,16 @@
+{{ partial "header.html" . }}
+<section id=content>
+
+    <ul class=posts_listing>
+        {{ range $name, $taxonomy := .Site.Taxonomies.tags }}
+        {{ with $.Site.GetPage (printf "/tags/%s" $name) }}
+        <li>
+            <h2>
+
+                <a href="{{ .Permalink }}">{{ $name }}</a>
+            </h2>
+        </li>
+        {{ end }}
+        {{ end }}
+    </ul>
+</section>

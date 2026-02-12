@@ -1,0 +1,187 @@
+- conference: Droidcon Turin
+  month: February 2014
+  items: 
+   - name: Best practices to develop for different android device classifications
+     authorname: Hasan Hosgel
+     slideslink: http://www.slideshare.net/hosgel/droidcon-it-2014-best-practices-to-develop-for-different-android-device-classifications
+     authorlink: http://www.slideshare.net/hosgel
+   - name: Gradle - New build system
+     authorname: Martin Liersch
+     slideslink: https://docs.google.com/presentation/d/1dpKiDX67f-SVZIt4RGXkmbtQGUD1IUYt7mQyXvfw4_Y/edit#slide=id.p
+     authorlink: https://github.com/Goddchen
+   - name: From Android App to Killer App - How to Reach the Million-Downloads Milestone
+     authorname: Mario Viviani
+     slideslink: http://www.slideshare.net/MarioViviani/from-android-app-to-killer-app-how-to-reach-the-milliondownloads-milestone
+     authorlink: https://plus.google.com/u/0/+MarioViviani/posts
+   - name: One code to play 'em all
+     authorname: Tiziano Basile
+     slideslink: https://docs.google.com/file/d/0B906HQOAIPimeEZ5UExMWll2bWs/edit
+     authorlink: https://plus.google.com/u/0/+TizianoBasile/posts
+   - name: Mail online application
+     authorname: Massimo Carli
+     slideslink: http://www.slideshare.net/massimocarli/mail-online-android-application-at-droidcon-turin-italy
+     authorlink: http://www.slideshare.net/massimocarli
+   - name: You must and you can - Android UI Patterns
+     authorname: Gabriele Mariotti
+     slideslink: http://www.slideshare.net/gabrielemariotti/droidcon-italy-you-must-and-you-can-android-ui-patterns
+     authorlink: https://plus.google.com/u/0/+GabrieleMariotti/posts
+   - name: Augmented Smartphone
+     authorname: Stefano Sanna
+     slideslink: http://www.slideshare.net/gerdavax/augmented-smartphone
+     authorlink: http://www.slideshare.net/gerdavax
+   - name: Tales & Legends of Low Latency Audio on Android
+     authorname: rotxed
+     slideslink: http://www.slideshare.net/rotxed/tales-legends-of-low-latency-audio-on-android
+     authorlink: http://www.slideshare.net/rotxed
+   - name: Android UI Testing with Espresso
+     authorname: Xavi Rigau
+     slideslink: https://speakerdeck.com/xrigau/android-ui-testing-with-espresso
+     authorlink: https://speakerdeck.com/xrigau
+- conference: Droidcon London
+  month: October 2013
+  items:
+   - name: Awesomeness Checklist
+     authorname: Taylor Ling
+     slideslink: https://speakerdeck.com/taylorling/awesomeness-checklist-droidcon-uk
+     authorlink: https://plus.google.com/u/0/+TaylorLing/posts
+   - name: This way up
+     authorname: Jeff Gilfelt
+     slideslink: https://speakerdeck.com/jgilfelt/this-way-up-implementing-effective-navigation-on-android
+     authorlink: https://plus.google.com/+JeffGilfelt/posts
+   - name: Responsive Design in Android
+     authorname: Juhani Lehtimäki
+     slideslink: https://docs.google.com/presentation/d/1xOK5D0-zoUFlaackZefZJ5HRhQxVaioWmidlNxGnZAs/edit#slide=id.g100fcd8a0_2_18
+     authorlink: https://plus.google.com/+JuhaniLehtim%C3%A4ki/posts
+   - name: Content Providers
+     authorname: Mathieu Calba
+     slideslink: https://speakerdeck.com/mathieu_calba/power-your-app-with-content-provider
+     authorlink: https://speakerdeck.com/mathieu_calba
+   - name: Customising your Views
+     authorname: Benjamin Weiss
+     slideslink: https://docs.google.com/presentation/d/1_3adlAuTh6BHXzhFVOAOjCjPNCjAbJJM1j_Wy67LAEs/edit#slide=id.ge99823dc_023
+     authorlink: https://plus.google.com/+BenjaminWeiss/posts
+   - name: Bringing Firefox to Android
+     authorname: Lucas Rocha
+     slideslink: https://speakerdeck.com/lucasr/bringing-firefox-to-android
+     authorlink: https://plus.google.com/+LucasRocha/posts
+   - name: Case Studies in Android Design
+     authorname: Jamie McDonald
+     slideslink: https://speakerdeck.com/jdamcd/case-studies-in-android-design
+     authorlink: https://plus.google.com/+JamieMcDonalDroid/posts
+   - name: All About Gradle
+     authorname: Martin Liersch
+     slideslink: https://docs.google.com/presentation/d/1s6D1GwjKeoG9cEsTEXlWPGyo6kbLFNB6EXxsUtDB9IA/edit?forcehl=1&hl=en#slide=id.p
+     authorlink: https://plus.google.com/+MartinLiersch
+   - name: Android For Healthcare
+     authorname: Linden Darling
+     slideslink: http://www.slideshare.net/LindenDarling/android-for-healthcare-droidcon-london-2013-27596741
+     authorlink: https://plus.google.com/+LindenDarling/posts
+   - name: Simple Persistence with Cupboard
+     authorname: Hugo Visser
+     slideslink: https://docs.google.com/presentation/d/1giCUSlDwdG2ghbbuHBvrL-gqfnw0Q3RSlTBOCVmouPQ/pub?start=false&loop=false&delayms=3000#slide=id.p
+     authorlink: https://plus.google.com/+HugoVisser
+- conference: Dutch Android User Group
+  month: July 2014
+  items:
+   - name: A short talk about the new views in the L Preview
+     authorname: Wolfram Rittmeyer
+     slideslink: https://speakerdeck.com/writtmeyer/new-views-in-android-l
+     authorlink: https://plus.google.com/+WolframRittmeyer/posts
+   - name: A beginners guide to Android Wear
+     authorname: Ali Derbane
+     slideslink: https://docs.google.com/presentation/d/1lQEBjWfp7yfVkvTwTLLXIC74_jVB0GyqiYFzbdNvAW0/edit#slide=id.g10fe4b53c_141
+     authorlink: https://plus.google.com/+AliDerbane/posts
+- conference: Droidcon Berlin
+  month: May 2014
+  items:
+   - name: Location Based Solutions in the Android Realm
+     authorname: Juergen Feytho
+     slideslink: http://www.slideshare.net/droidcon/matchinguu-droidcon-presentation
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Android programming Pushing the limits
+     authorname: Erik Hellman
+     slideslink: http://www.slideshare.net/droidcon/android-programming-pushingthelimits
+     authorlink: https://plus.google.com/+ErikHellman/posts
+   - name: Crashing in Style
+     authorname: Tam Hanna and Annette Bosbach
+     slideslink: http://www.slideshare.net/droidcon/crashing-in-style
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Android Industrial Mobility
+     authorname: Pietro F. Maggi
+     slideslink: http://www.slideshare.net/droidcon/android-industrial-mobility
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Details Matter in UX
+     authorname: Juhani Lehtimäki
+     slideslink: http://www.slideshare.net/droidcon/details-matter-in-ux
+     authorlink: https://plus.google.com/+JuhaniLehtim%C3%A4ki/posts
+   - name: From sensor data to android and back
+     authorname: Lars Gregori
+     slideslink: http://www.slideshare.net/droidcon/from-sensor-datatoandroidandback
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Droidparts
+     authorname: Alex Yanchenko
+     slideslink: http://www.slideshare.net/droidcon/droidparts
+     authorlink: http://www.slideshare.net/droidcon
+   - name: New age graphics in android x86
+     authorname: Björn Taubert (Intel)
+     slideslink: http://www.slideshare.net/droidcon/newagegraphicsandroidx86
+     authorlink: http://www.slideshare.net/droidcon
+   - name: 5 Tips of monetization
+     authorname: Cheng Luo (Amazon)
+     slideslink: http://www.slideshare.net/droidcon/5-tips-of-monetization-35666765
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Testing and building Android
+     authorname: Enrique López Mañas
+     slideslink: http://www.slideshare.net/droidcon/testing-and-building-android
+     authorlink: https://plus.google.com/u/0/+EnriqueL%C3%B3pezMa%C3%B1as/posts
+   - name: The art of cabala.sh
+     authorname: Peter Krauss
+     slideslink: http://www.slideshare.net/droidcon/the-artofcalabash-peterkrauss
+     authorlink: http://www.slideshare.net/droidcon
+   - name: CGM Life- a new dimension in Consumer Healthcare
+     authorname: Holger Oestriech
+     slideslink: http://www.slideshare.net/droidcon/cgm-life-sdkdroidcon2014v3-35665791
+     authorlink: http://www.slideshare.net/droidcon
+   - name: X Platform - an example based comparision of sdks (Gaming)
+     authorname: Simon Raesch and Tobias Gries
+     slideslink: http://www.slideshare.net/droidcon/raesch-gries-droidcon-2014
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Android and OpenGL ES 2+
+     authorname: Andreas Nilsson
+     slideslink: http://www.slideshare.net/droidcon/android-open-gl2droidcon2014
+     authorlink: http://www.jayway.com/blog
+   - name: Quantified self
+     authorname: Andreas Schreiber
+     slideslink: http://www.slideshare.net/droidcon/20140508-quantified-self-droidcon
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Memory Tuning Android for Low-Ram Devices
+     authorname: Chris Kuhl and Iago Lopez Galeiras
+     slideslink: http://www.slideshare.net/droidcon/tuning-android-for-low-ram-devices
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Froyo to Kitkat - Two years of developing and Maintaining DeliRadio
+     authorname: Andy Dyer
+     slideslink: http://www.slideshare.net/droidcon/froyo-to-kit-kat-two-years-developing-maintaining-deliradio
+     authorlink: http://www.slideshare.net/droidcon
+   - name: Security under Android
+     authorname: Raimund Genes (TrendMicro)
+     slideslink: http://www.slideshare.net/droidcon/droidcon2013-security-genestrendmicro
+     authorlink: http://www.slideshare.net/droidcon
+- conference: Droidcon New York
+  month: Sept 2014
+  items:
+   - name: Android Animations
+     authorname: Dallas Gutauckis
+     slideslink: https://speakerdeck.com/dallasgutauckis/android-animations
+     authorlink: https://plus.google.com/u/0/+DallasGutauckis/posts
+   - name: Deep Dive into Android State Restoration
+     authorname: Cyril Mottier
+     slideslink: https://speakerdeck.com/cyrilmottier/deep-dive-into-android-state-restoration
+     authorlink: https://plus.google.com/u/0/+CyrilMottier/posts
+   - name: RxJava Easy Wins
+     authorname: Ron Shapiro
+     slideslink: https://speakerdeck.com/ronshapiro/rxjava-easy-wins-droidcon-nyc-2014
+     authorlink: https://plus.google.com/u/0/109744651193283321662/posts
+   - name: Creating your own Google Cast app
+     authorname: Paul Lammertsma
+     slideslink: https://github.com/Pixplicity/castdemo/blob/master/Creating%20your%20own%20Google%20Cast%20app.pptx?raw=true
+     authorlink: https://plus.google.com/+PaulLammertsma/posts

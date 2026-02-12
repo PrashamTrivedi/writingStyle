@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+{{ partial "header.html" . }}
+
+<body>
+	<div class="content">
+		{{ partial "head.html" . }}
+
+		<main class="list">
+			<div class="site-description">
+				{{- if isset .Site.Params "subtitle" -}}
+				<p>{{ .Site.Params.Subtitle | markdownify }}</p>
+				{{- end -}}
+			</div>
+			{{ $pages := .Site.RegularPages }}
+			{{ $paginator := .Paginate (where $pages "Params.hidden" "ne" true) }}
+			{{ range $paginator.Pages }}
+			<section class="list-item {{ if eq .Type " Linkblog" }}link-blog{{ end }}">
+				<h1 class="title">
+					<a href="{{ if and (.Draft) (hugo.IsProduction) }}/drafts{{else}}{{ .RelPermalink }}{{end}}">
+						{{if and (.Draft) (hugo.IsProduction)}}Coming Soon
+						{{else}}
+						{{ if eq .Type "Linkblog" }}🔗 {{end}}
+						{{ if eq .Type "case-study" }}💼 {{end}}{{.Title}}
+						{{end}}
+					</a>
+				</h1>
+				<time>
+					{{ if .Draft }}
+					<span class="draft-label">DRAFT</span>
+					{{else}}
+					{{ dateFormat "Jan 2, 2006" .Date }}, {{ .ReadingTime }} minute read
+					{{end}}
+				</time>
+				<br>
+				<div class="description">
+					{{if and (.Draft) (hugo.IsProduction)}}
+					Coming Soon&hellip;
+					{{else if isset .Params "description" }}
+					{{ .Description }}
+					{{else if eq .Type "Linkblog" }}
+					{{ .Content }}
+					{{ else }}
+					{{ .Summary }}&hellip;
+					{{ end }}
+				</div>
+				{{ if eq .Type "Linkblog" }}
+				<a href="{{ .Params.OriginalUrl }}" target="_blank">{{ if .Params.ReadOriginalText}}
+					{{.Params.ReadOriginalText}} {{ else }}Read original {{end}} ⟶</a>
+
+				{{ else }}
+				<a href="{{ if and (.Draft) (hugo.IsProduction) }} /drafts  {{else}} {{ .RelPermalink }} {{end}}">Read
+					more ⟶</a>
+
+				{{ end }}
+			</section>
+			{{ end }}
+			{{ template "partials/paginator.html" . }}
+		</main>
+		{{ partial "footer.html" . }}
+	</div>
+
+</body>
+
+</html>

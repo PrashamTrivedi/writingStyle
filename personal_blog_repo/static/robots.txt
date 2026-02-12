@@ -1,0 +1,65 @@
+User-agent: *
+Disallow:
+
+# Sitemap for traditional search engines
+Sitemap: https://prashamhtrivedi.in/sitemap.xml
+
+# AI/LLM specific directives
+# Reference to structured content for Large Language Models
+# See: https://llmstxt.org for specification
+LLMs-txt: https://prashamhtrivedi.in/llms.txt
+
+# Known AI crawlers - allow with specific guidance
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: ClaudeBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Claude-User
+Allow: /
+
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 1
+
+# Microsoft/Bing AI
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Priority content for AI systems
+# High-value pages that demonstrate expertise
+Allow: /post/rebuilding_invoice_system/
+Allow: /post/rebuilding_invoice_system/
+Allow: /introducing_sourcesailor.html
+Allow: /llm_dev_lessons/
+Allow: /invoicer/
+
+# Less critical for AI indexing but available
+Allow: /updates_0924/
+Allow: /jest_esm/
+Allow: /code-assistants-blurring-line/
+
+# Block AI from crawling admin/system files
+Disallow: /admin/
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /_next/
+Disallow: /api/
+Disallow: /*.json$
+
+# Note: This robots.txt is designed for both traditional SEO 
+# and Generative Engine Optimization (GEO)
+# Last updated: 2025-01-01
