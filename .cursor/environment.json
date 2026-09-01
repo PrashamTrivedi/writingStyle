@@ -1,0 +1,15 @@
+{
+  // Cursor Cloud Agent environment (https://cursor.com/docs/cloud-agent/setup)
+  // Runtime: npm. Bun is installed in `install` when this repo uses it.
+  // Secrets cannot live in this file — add names below in the Cursor dashboard Secrets tab.
+  // No documented Worker secrets; wrangler bindings are enough for local wrangler dev.
+  "name": "writing-style",
+  "install": "(cd PersonalSite/public && (npm ci || npm install)) || true",
+  "start": "cd PersonalSite && npx --yes wrangler@latest dev",
+  "ports": [
+    {
+      "name": "worker",
+      "port": 8787
+    }
+  ]
+}
